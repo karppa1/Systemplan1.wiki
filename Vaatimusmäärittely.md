@@ -138,8 +138,7 @@ ohjelmiston osa-alueita/lohkoja?
 ### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
 
 * lorem ipsum
-* ![](https://www.lucidchart.com/publicSegments/view/c40b4eee-64f5-4367-a966-d49001dc3524/image.jpeg)
-
+![](https://www.lucidchart.com/publicSegments/view/5f57669a-6004-4d08-9c6c-4018d24cc841/image.png)
 
 ### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
 
